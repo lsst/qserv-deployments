@@ -1,9 +1,3 @@
-mode: db-only
-
-czarSmig.runId: 1797550961
-replSmig.runId: 1797550961
-workerSmig.runId: 1797550961
-
 czars:
   tier: [dev-czar]
 
